@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании - ООО «МИНПАРТ»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about-page">
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/minpart_logo.png" alt="МИНПАРТ" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="about.html" class="nav-link active">О компании</a>
+                    <a href="products.html" class="nav-link">Каталог</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                </nav>
+                <button class="btn-admin" onclick="openAdminLogin()">Войти</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="about-header-text">
+        <div class="container">
+            <h1 class="about-main-title">ООО «МИНПАРТ»</h1>
+            <p class="about-main-subtitle">Ваш партнер по поставке запчастей для горной отрасли</p>
+        </div>
+    </section>
+
+
+    <!-- Основная информация о компании -->
+    <section class="about-main about-page-bg">
+        <div class="container">
+            <div class="about-main-content">
+                <!-- Ключевые факты -->
+                <div class="about-facts">
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <div class="fact-content">
+                            <h3 class="fact-title">Работа компании</h3>
+                            <p class="fact-text">Ведется с 2020 года</p>
+                        </div>
+                    </div>
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div class="fact-content">
+                            <h3 class="fact-title">Основные рынки</h3>
+                            <p class="fact-text">Россия, Казахстан</p>
+                        </div>
+                    </div>
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
+                        <div class="fact-content">
+                            <h3 class="fact-title">Команда</h3>
+                            <p class="fact-text">5 человек с опытом работы в зарубежных компаниях</p>
+                        </div>
+                    </div>
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                        <div class="fact-content">
+                            <h3 class="fact-title">Опыт работы</h3>
+                            <p class="fact-text">В горнорудном секторе более 10 лет</p>
+                        </div>
+                    </div>
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <div class="fact-content">
+                            <h3 class="fact-title">Партнеры</h3>
+                            <p class="fact-text">Расположены в Китае, Турции, США</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Локации -->
+    <section class="locations-section">
+        <div class="container">
+            <h2 class="section-title">Локации</h2>
+            <div class="locations-content">
+                <div class="locations-image">
+                    <img src="images/minpart_location.png" alt="Локации ООО МИНПАРТ" class="location-img">
+                </div>
+                <div class="locations-list">
+                    <div class="location-item">
+                        <div class="location-marker">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <span class="location-name">Екатеринбург</span>
+                    </div>
+                    <div class="location-item">
+                        <div class="location-marker">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <span class="location-name">Челябинск</span>
+                    </div>
+                    <div class="location-item">
+                        <div class="location-marker">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <span class="location-name">Санкт-Петербург</span>
+                    </div>
+                    <div class="location-item">
+                        <div class="location-marker">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <span class="location-name">Иркутск</span>
+                    </div>
+                    <div class="location-item">
+                        <div class="location-marker">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <span class="location-name">Хабаровск</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages-section">
+        <div class="container">
+            <h2 class="section-title">Преимущества</h2>
+            <div class="advantages-intro">
+                <p>Понимание специфики отрасли и умение подбирать оптимальные технические решения, гарантируют надежность и качество нашей работы.</p>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-card advantage-row-1">
+                    <div class="advantage-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-title">Гибкие подходы к вариантам сотрудничества</h3>
+                    <p class="advantage-description">Индивидуальные условия работы, адаптированные под потребности каждого клиента</p>
+                </div>
+                <div class="advantage-card advantage-row-1">
+                    <div class="advantage-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                            <line x1="1" y1="10" x2="23" y2="10"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-title">Возможность работы со 100% постоплатой</h3>
+                    <p class="advantage-description">Удобные условия оплаты для наших партнеров</p>
+                </div>
+                <div class="advantage-card advantage-row-1">
+                    <div class="advantage-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"/>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-title">Организация работы через тендерные площадки</h3>
+                    <p class="advantage-description">Участие в государственных и коммерческих тендерах</p>
+                </div>
+                <div class="advantage-card advantage-row-2">
+                    <div class="advantage-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-title">Опыт сотрудничества с крупными холдингами</h3>
+                    <p class="advantage-description">Проверенная репутация и успешные проекты с ведущими компаниями отрасли</p>
+                </div>
+                <div class="advantage-card advantage-row-2">
+                    <div class="advantage-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-title">Наличие конструкторской документации производителей</h3>
+                    <p class="advantage-description">Полный комплект технической документации для точного подбора оборудования</p>
+                </div>
+                <div class="advantage-card advantage-row-2">
+                    <div class="advantage-icon">
+                        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3 class="advantage-title">Знания технических аспектов предлагаемых продуктов</h3>
+                    <p class="advantage-description">Глубокое понимание технологий и особенностей оборудования</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Что мы предоставляем -->
+    <section class="services-section">
+        <div class="container">
+            <h2 class="section-title">Мы предоставляем</h2>
+            <div class="services-list">
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Консультации по подбору оборудования</h3>
+                        <p class="service-description">Наши специалисты помогут выбрать наиболее подходящие решения в зависимости от Ваших потребностей.</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"/>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Гарантия качества</h3>
+                        <p class="service-description">Поставка только сертифицированной продукции от проверенных производителей.</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Оперативная доставка</h3>
+                        <p class="service-description">Оптимизированные логистические решения для своевременного снабжения Вашего предприятия.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrap">
+                <div class="footer__contacts">
+                    <div class="footer__phones">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <a href="tel:+79221084744">+7 922 108 47 44</a>
+                    </div>
+
+                    <div class="footer__address">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>620142, Свердловская область, г Екатеринбург, ул. Белинского, д. 182</span>
+                    </div>
+
+                    <div class="footer__emails">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <a href="mailto:minpart66@mail.ru">minpart66@mail.ru</a>
+                    </div>
+                </div>
+
+                <ul class="footer__menu footer__menu_general">
+                    <p class="footer__menu-caption">ООО «Минпарт»</p>
+                    <li class="footer__menu-item">
+                        <a href="about.html">О компании</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="products.html">Каталог</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+
+                <div class="footer__copyright">
+                    <span>©</span> ООО «Минпарт», 2024
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminLogin()">&times;</span>
+            <h2>Вход</h2>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Имя пользователя</label>
+                    <input type="text" id="admin-username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Пароль</label>
+                    <input type="password" id="admin-password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <div id="login-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/company-data.js"></script>
+    <script src="js/common.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Контакты уже встроены в HTML, не нужно загружать динамически
+
+            // Анимация появления городов при скролле (двунаправленная)
+            const locationItems = document.querySelectorAll('.location-item');
+            const observerOptions = {
+                threshold: 0.2,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const locationObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.classList.add('animate');
+                            entry.target.classList.remove('animate-out');
+                        }, index * 150);
+                    } else {
+                        entry.target.classList.remove('animate');
+                        entry.target.classList.add('animate-out');
+                    }
+                });
+            }, observerOptions);
+
+            locationItems.forEach(item => {
+                locationObserver.observe(item);
+            });
+
+            // Анимация карточек преимуществ при появлении в viewport
+            const advantageCards = document.querySelectorAll('.advantage-card');
+            const advantagesSection = document.querySelector('.advantages-section');
+            
+            const advantageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        advantageCards.forEach((card, index) => {
+                            setTimeout(() => {
+                                card.classList.add('advantage-visible');
+                            }, index * 100);
+                        });
+            } else {
+                        advantageCards.forEach(card => {
+                            card.classList.remove('advantage-visible');
+                        });
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            if (advantagesSection) {
+                advantageObserver.observe(advantagesSection);
+            }
+        });
+    </script>
+</body>
+</html>

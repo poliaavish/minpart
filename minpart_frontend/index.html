@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО «МИНПАРТ» - Запчасти для горной промышленности</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/minpart_logo.png" alt="МИНПАРТ" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link active">Главная</a>
+                    <a href="about.html" class="nav-link">О компании</a>
+                    <a href="products.html" class="nav-link">Каталог</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                </nav>
+                <button class="btn-admin" onclick="openAdminLogin()">Войти</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный слайдер -->
+    <div class="main-intro">
+        <div class="main-intro__slider js-main-intro-slider">
+            <div class="main-intro__slides">
+                <div class="main-intro__slide active">
+                    <div class="main-intro__slide-image">
+                        <img src="images/main/main1.png" alt="ООО МИНПАРТ" class="main-intro__slide-img">
+                    </div>
+                </div>
+                <div class="main-intro__slide">
+                    <div class="main-intro__slide-image">
+                        <img src="images/main/main3.png" alt="ООО МИНПАРТ" class="main-intro__slide-img">
+                    </div>
+                </div>
+                <div class="main-intro__slide">
+                    <div class="main-intro__slide-image">
+                        <img src="images/main/main4.png" alt="ООО МИНПАРТ" class="main-intro__slide-img">
+                    </div>
+                </div>
+                <div class="main-intro__slide">
+                    <div class="main-intro__slide-image">
+                        <img src="images/main/main6.png" alt="ООО МИНПАРТ" class="main-intro__slide-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- О компании -->
+    <div class="main-about">
+        <div class="container">
+            <div class="main-about__wrap">
+                <div class="main-about__content">
+                    <div class="block-title block-title_blue">
+                        <span class="block-title__label block-title__label_white">Кто мы?</span>
+                        <h2>О компании</h2>
+                    </div>
+                    <div class="main-about__descr">
+                        <p>ООО «МИНПАРТ» — надежный партнер горнодобывающих предприятий в их обеспечении современным промышленным оборудованием и запасными частями. Мы специализируемся на поставках высококачественных машин, агрегатов и комплектующих, способных выдерживать самые сложные условия эксплуатации.</p>
+                    </div>
+                    <div class="main-about__text">
+                        <p>ООО «МИНПАРТ» обеспечивает надежные поставки, способствующие повышению эффективности и стабильности работы горнодобывающих предприятий. Мы работаем на результат и стремимся стать вашим стратегическим партнером в развитии производства.</p>
+                    </div>
+                    <a href="about.html" class="btn btn_border">Подробнее</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Преимущества -->
+    <div class="advantages">
+        <div class="container">
+            <div class="advantages__wrap">
+                <div class="advantages__content">
+                    <div class="block-title">
+                        <span class="block-title__label">Почему мы?</span>
+                        <h2>Преимущества ООО «МИНПАРТ»</h2>
+                    </div>
+                    <div class="advantages__text">
+                        <p>Понимание специфики отрасли и умение подбирать оптимальные технические решения, гарантируют надежность и качество нашей работы.</p>
+                    </div>
+                </div>
+                <ul class="advantages__list">
+                    <li class="advantages__list-item">
+                        <div class="advantages__list-image">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <path d="M9 9h6v6H9z"/>
+                            </svg>
+                        </div>
+                        <span>Гибкие подходы к вариантам сотрудничества</span>
+                    </li>
+                    <li class="advantages__list-item">
+                        <div class="advantages__list-image">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
+                        <span>Возможность работы со 100% постоплатой</span>
+                    </li>
+                    <li class="advantages__list-item">
+                        <div class="advantages__list-image">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <span>Организация работы через тендерные площадки</span>
+                    </li>
+                    <li class="advantages__list-item">
+                        <div class="advantages__list-image">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <span>Опыт сотрудничества с крупными холдингами</span>
+                    </li>
+                    <li class="advantages__list-item">
+                        <div class="advantages__list-image">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="16" y1="13" x2="8" y2="13"/>
+                                <line x1="16" y1="17" x2="8" y2="17"/>
+                                <polyline points="10 9 9 9 8 9"/>
+                            </svg>
+                        </div>
+                        <span>Наличие конструкторской документации производителей</span>
+                    </li>
+                    <li class="advantages__list-item">
+                        <div class="advantages__list-image">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 20h9"/>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                            </svg>
+                        </div>
+                        <span>Знания технических аспектов предлагаемых продуктов</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Основные бренды -->
+    <div class="brands">
+        <div class="container">
+            <div class="brands__wrap">
+                <div class="block-title">
+                    <span class="block-title__label">С кем мы работаем?</span>
+                    <h2>Основные бренды</h2>
+                </div>
+                <div class="brands__grid">
+                    <div class="brands__item">
+                        <img src="images/brand/brand1.png" alt="Бренд 1" class="brands__img">
+                    </div>
+                    <div class="brands__item">
+                        <img src="images/brand/brand2.png" alt="Бренд 2" class="brands__img">
+                    </div>
+                    <div class="brands__item">
+                        <img src="images/brand/brand3.png" alt="Бренд 3" class="brands__img">
+                    </div>
+                    <div class="brands__item">
+                        <img src="images/brand/brand4.png" alt="Бренд 4" class="brands__img">
+                    </div>
+                    <div class="brands__item">
+                        <img src="images/brand/brand5.png" alt="Бренд 5" class="brands__img">
+                    </div>
+                    <div class="brands__item">
+                        <img src="images/brand/brand6.png" alt="Бренд 6" class="brands__img">
+                    </div>
+                    <div class="brands__item">
+                        <img src="images/brand/brand7.png" alt="Бренд 7" class="brands__img">
+                    </div>
+                    <div class="brands__item">
+                        <img src="images/brand/brand8.png" alt="Бренд 8" class="brands__img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrap">
+                <div class="footer__contacts">
+                    <div class="footer__phones">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <a href="tel:+79221084744">+7 922 108 47 44</a>
+                    </div>
+
+                    <div class="footer__address">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>620142, Свердловская область, г Екатеринбург, ул. Белинского, д. 182</span>
+                    </div>
+
+                    <div class="footer__emails">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <a href="mailto:minpart66@mail.ru">minpart66@mail.ru</a>
+                    </div>
+                </div>
+
+                <ul class="footer__menu footer__menu_general">
+                    <p class="footer__menu-caption">ООО «Минпарт»</p>
+                    <li class="footer__menu-item">
+                        <a href="about.html">О компании</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="products.html">Каталог</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+
+                <div class="footer__copyright">
+                    <span>©</span> ООО «Минпарт», 2024
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно входа администратора -->
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminLogin()">&times;</span>
+            <h2>Вход</h2>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Имя пользователя</label>
+                    <input type="text" id="admin-username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Пароль</label>
+                    <input type="password" id="admin-password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <div id="login-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/company-data.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/slider.js"></script>
+</body>
+</html>

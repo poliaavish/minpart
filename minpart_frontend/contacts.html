@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - ООО «МИНПАРТ»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about-page">
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/minpart_logo.png" alt="МИНПАРТ" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="about.html" class="nav-link">О компании</a>
+                    <a href="products.html" class="nav-link">Каталог</a>
+                    <a href="contacts.html" class="nav-link active">Контакты</a>
+                </nav>
+                <button class="btn-admin" onclick="openAdminLogin()">Войти</button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Контактная информация -->
+    <section class="contacts-main-section">
+        <div class="container">
+            <div class="contacts-content-wrapper">
+                <h1 class="contacts-title">Контакты</h1>
+                <div class="contacts-info" id="contacts-content">
+                    <p>Загрузка контактов...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Форма обратной связи -->
+    <section class="services-section">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="customer_name">Ваше имя *</label>
+                        <input type="text" id="customer_name" name="customer_name" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel">
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Название компании</label>
+                        <input type="text" id="company" name="company" autocomplete="organization">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение *</label>
+                        <textarea id="message" name="message" rows="5" autocomplete="off" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="privacy_policy" name="privacy_policy" required>
+                            <label for="privacy_policy" class="checkbox-label">
+                                Я соглашаюсь с <a href="privacy-policy.html" target="_blank" class="privacy-link">политикой конфиденциальности</a> *
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrap">
+                <div class="footer__contacts">
+                    <div class="footer__phones">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <a href="tel:+79221084744">+7 922 108 47 44</a>
+                    </div>
+
+                    <div class="footer__address">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>620142, Свердловская область, г Екатеринбург, ул. Белинского, д. 182</span>
+                    </div>
+
+                    <div class="footer__emails">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <a href="mailto:minpart66@mail.ru">minpart66@mail.ru</a>
+                    </div>
+                </div>
+
+                <ul class="footer__menu footer__menu_general">
+                    <p class="footer__menu-caption">ООО «Минпарт»</p>
+                    <li class="footer__menu-item">
+                        <a href="about.html">О компании</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="products.html">Каталог</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+
+                <div class="footer__copyright">
+                    <span>©</span> ООО «Минпарт», 2024
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminLogin()">&times;</span>
+            <h2>Вход</h2>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Имя пользователя</label>
+                    <input type="text" id="admin-username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Пароль</label>
+                    <input type="password" id="admin-password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <div id="login-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/company-data.js"></script>
+    <script src="js/common.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            loadContacts();
+            setupContactForm();
+        });
+
+        function loadContacts() {
+            const info = getCompanyInfo('contacts');
+            const contactsContent = document.getElementById('contacts-content');
+            
+            if (info && info.content) {
+                const lines = info.content.split('\n');
+                const phoneLine = lines.find(line => line.includes('Телефон:'));
+                const emailLine = lines.find(line => line.includes('Email:'));
+                
+                let content = '<div class="contacts-items">';
+                if (phoneLine) {
+                    const phone = phoneLine.replace('Телефон:', '').trim();
+                    content += `<div class="contact-item">
+                        <span class="contact-label">Телефон:</span>
+                        <span class="contact-value">${phone}</span>
+                    </div>`;
+                }
+                if (emailLine) {
+                    const email = emailLine.replace('Email:', '').trim();
+                    content += `<div class="contact-item">
+                        <span class="contact-label">Email:</span>
+                        <span class="contact-value">${email}</span>
+                    </div>`;
+                }
+                content += '</div>';
+                contactsContent.innerHTML = content;
+            } else {
+                contactsContent.innerHTML = '<p>Контакты временно недоступны</p>';
+            }
+        }
+
+        function setupContactForm() {
+            const form = document.getElementById('contact-form');
+            const messageDiv = document.getElementById('form-message');
+            const privacyCheckbox = document.getElementById('privacy_policy');
+            
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                
+                if (!privacyCheckbox.checked) {
+                    messageDiv.className = 'form-message error';
+                    messageDiv.textContent = 'Необходимо согласиться с политикой конфиденциальности';
+                    messageDiv.style.display = 'block';
+                    return;
+                }
+                
+                const formData = {
+                    customer_name: document.getElementById('customer_name').value,
+                    email: document.getElementById('email').value,
+                    phone: document.getElementById('phone').value || null,
+                    company: document.getElementById('company').value || null,
+                    message: document.getElementById('message').value,
+                };
+                
+                try {
+                    messageDiv.className = 'form-message';
+                    messageDiv.style.display = 'none';
+                    
+                    await publicAPI.createApplication(formData);
+                    
+                    messageDiv.className = 'form-message success';
+                    messageDiv.textContent = 'Сообщение успешно отправлено! Мы свяжемся с вами в ближайшее время.';
+                    messageDiv.style.display = 'block';
+                    
+                    form.reset();
+                } catch (error) {
+                    messageDiv.className = 'form-message error';
+                    messageDiv.textContent = `Ошибка: ${error.message}`;
+                    messageDiv.style.display = 'block';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

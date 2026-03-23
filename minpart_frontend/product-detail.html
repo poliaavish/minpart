@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Детали товара - ООО «МИНПАРТ»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/minpart_logo.png" alt="МИНПАРТ" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="about.html" class="nav-link">О компании</a>
+                    <a href="products.html" class="nav-link">Каталог</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                </nav>
+                <button class="btn-admin" onclick="openAdminLogin()">Войти</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="products-page">
+        <div class="container">
+            <div class="product-detail" id="product-detail">
+                <p>Загрузка информации о товаре...</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ООО «МИНПАРТ»</h3>
+                    <p>Поставщик запасных частей и оборудования для горно-обогатительной промышленности</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <div id="footer-contacts">
+                        <p>Загрузка контактов...</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <a href="index.html">Главная</a>
+                    <a href="about.html">О компании</a>
+                    <a href="products.html">Каталог</a>
+                    <a href="contacts.html">Контакты</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ООО «МИНПАРТ». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminLogin()">&times;</span>
+            <h2>Вход</h2>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Имя пользователя</label>
+                    <input type="text" id="admin-username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Пароль</label>
+                    <input type="password" id="admin-password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <div id="login-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/company-data.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/common.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = urlParams.get('id');
+            
+            if (productId) {
+                loadProductDetail(productId);
+            } else {
+                // Если нет ID, перенаправляем на каталог
+                window.location.href = 'products.html';
+            }
+            
+            loadContacts();
+        });
+
+        function loadProductDetail(id) {
+            const product = getProductById(id);
+            const detailDiv = document.getElementById('product-detail');
+            
+            if (product) {
+                detailDiv.innerHTML = `
+                    <a href="products.html" class="btn btn-secondary" style="margin-bottom: 2rem;">← Назад к каталогу</a>
+                    <img src="${product.image_url || 'images/placeholder.jpg'}" alt="${product.name}" class="product-detail-image" onerror="this.src='images/placeholder.jpg'">
+                    <div class="product-detail-info">
+                        <h1 style="color: var(--primary-blue); margin-bottom: 1rem;">${product.name}</h1>
+                        ${product.category ? `<span class="product-category" style="margin-bottom: 1rem; display: inline-block;">${product.category}</span>` : ''}
+                        ${product.description ? `<div style="margin-bottom: 1.5rem; line-height: 1.8;"><h3>Описание:</h3><p>${product.description}</p></div>` : ''}
+                        ${product.specifications ? `<div style="margin-bottom: 1.5rem;"><h3>Характеристики:</h3><div style="white-space: pre-line; line-height: 1.8;">${product.specifications}</div></div>` : ''}
+                        <a href="contacts.html" class="btn btn-primary">Связаться с нами</a>
+                    </div>
+                `;
+            } else {
+                detailDiv.innerHTML = '<p>Товар не найден</p><a href="products.html" class="btn btn-secondary">← Назад к каталогу</a>';
+            }
+        }
+
+        function loadContacts() {
+            const info = getCompanyInfo('contacts');
+            const footerContacts = document.getElementById('footer-contacts');
+            if (info && info.content) {
+                footerContacts.innerHTML = `<div style="white-space: pre-line;">${info.content}</div>`;
+            }
+        }
+    </script>
+</body>
+</html>

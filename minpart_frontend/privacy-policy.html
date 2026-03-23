@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности - ООО «МИНПАРТ»</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about-page">
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/minpart_logo.png" alt="МИНПАРТ" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="about.html" class="nav-link">О компании</a>
+                    <a href="products.html" class="nav-link">Каталог</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                </nav>
+                <button class="btn-admin" onclick="openAdminLogin()">Войти</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Переплывающие иконки -->
+    <div class="floating-icons">
+        <div class="floating-icon" data-animation="vertical" style="top: 20%; left: 5%; animation-delay: 0s;">
+            <!-- Горы -->
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 20l9-9 9 9"/>
+                <path d="M3 20h18"/>
+                <path d="M8 20l4-4 4 4"/>
+            </svg>
+        </div>
+        <div class="floating-icon" data-animation="horizontal" style="top: 40%; right: 8%; animation-delay: 1.5s;">
+            <!-- Шестеренка -->
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 1v6m0 6v6M5.64 5.64l4.24 4.24m4.24 4.24l4.24 4.24M1 12h6m6 0h6M5.64 18.36l4.24-4.24m4.24-4.24l4.24-4.24"/>
+            </svg>
+        </div>
+        <div class="floating-icon" data-animation="diagonal" style="top: 60%; left: 10%; animation-delay: 3s;">
+            <!-- Колесо/шина -->
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="8"/>
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.34 6.34l2.83 2.83M14.83 14.83l2.83 2.83M6.34 17.66l2.83-2.83M14.83 9.17l2.83-2.83"/>
+            </svg>
+        </div>
+        <div class="floating-icon" data-animation="vertical" style="top: 80%; right: 12%; animation-delay: 4.5s;">
+            <!-- Цепь -->
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="8" cy="8" r="3"/>
+                <circle cx="16" cy="8" r="3"/>
+                <circle cx="8" cy="16" r="3"/>
+                <circle cx="16" cy="16" r="3"/>
+                <path d="M11 8h2M11 16h2M8 11v2M16 11v2"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Политика конфиденциальности -->
+    <section class="about-main about-page-bg">
+        <div class="container">
+            <div class="about-main-content">
+                <div class="about-text-block">
+                    <h1 class="about-main-title" style="color: var(--primary-blue); margin-bottom: 2rem;">Политика конфиденциальности</h1>
+                    <div class="privacy-content privacy-content-fullwidth">
+                        <p style="margin-bottom: 1.5rem; font-size: 1.125rem; color: var(--dark-gray);">Дата последнего обновления: 2024</p>
+                        
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">1. Общие положения</h2>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            Настоящая Политика конфиденциальности (далее – «Политика») определяет порядок обработки и защиты персональных данных пользователей веб-сайта ООО «МИНПАРТ» (далее – «Компания», «мы», «нас», «наш»). Используя наш сайт и предоставляя нам свои персональные данные, вы соглашаетесь с условиями настоящей Политики конфиденциальности.
+                        </p>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            ООО «МИНПАРТ» является оператором персональных данных в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных» (далее – «Закон о персональных данных»).
+                        </p>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">2. Персональные данные, которые мы собираем</h2>
+                        <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--dark-gray);">
+                            При использовании нашего сайта и заполнении форм обратной связи мы можем собирать следующие персональные данные:
+                        </p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 2rem; line-height: 1.8; color: var(--dark-gray);">
+                            <li><strong>Имя</strong> – ваше имя, указанное при заполнении формы обратной связи</li>
+                            <li><strong>Адрес электронной почты (email)</strong> – ваш электронный адрес для связи</li>
+                            <li><strong>Номер телефона</strong> – ваш контактный телефон (при указании)</li>
+                            <li><strong>Текст сообщения</strong> – содержание вашего обращения или запроса</li>
+                        </ul>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            Также мы можем автоматически собирать техническую информацию о вашем устройстве и использовании сайта, включая IP-адрес, тип браузера, операционную систему, дату и время посещения, страницы, которые вы просматриваете.
+                        </p>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">3. Цели обработки персональных данных</h2>
+                        <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--dark-gray);">
+                            ООО «МИНПАРТ» обрабатывает ваши персональные данные для следующих целей:
+                        </p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 2rem; line-height: 1.8; color: var(--dark-gray);">
+                            <li>Обработка и рассмотрение ваших запросов, обращений и заявок, поступивших через формы обратной связи на сайте</li>
+                            <li>Предоставление информации о наших товарах, услугах и условиях сотрудничества</li>
+                            <li>Связь с вами по вопросам, связанным с вашими запросами и заявками</li>
+                            <li>Заключение и исполнение договоров, связанных с предоставлением товаров и услуг</li>
+                            <li>Улучшение качества обслуживания и работы сайта</li>
+                            <li>Соблюдение требований законодательства Российской Федерации</li>
+                        </ul>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">4. Правовые основания обработки персональных данных</h2>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            Обработка персональных данных осуществляется на основании:
+                        </p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 2rem; line-height: 1.8; color: var(--dark-gray);">
+                            <li>Согласия субъекта персональных данных на обработку его персональных данных, выраженного путем проставления соответствующей отметки в форме обратной связи</li>
+                            <li>Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных»</li>
+                            <li>Иных нормативных правовых актов Российской Федерации</li>
+                        </ul>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">5. Способы и сроки обработки персональных данных</h2>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            Обработка персональных данных осуществляется с использованием средств автоматизации и без использования таких средств. Обработка включает в себя сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение персональных данных.
+                        </p>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            Персональные данные обрабатываются в течение срока, необходимого для достижения целей обработки, или в течение срока, установленного законодательством Российской Федерации. После достижения целей обработки или истечения срока хранения персональные данные подлежат уничтожению или обезличиванию.
+                        </p>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">6. Меры по защите персональных данных</h2>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            ООО «МИНПАРТ» принимает необходимые и достаточные правовые, организационные и технические меры для защиты персональных данных от неправомерного доступа, уничтожения, изменения, блокирования, копирования, предоставления, распространения, а также от иных неправомерных действий в отношении персональных данных. К таким мерам относятся:
+                        </p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 2rem; line-height: 1.8; color: var(--dark-gray);">
+                            <li>Назначение ответственного за организацию обработки персональных данных</li>
+                            <li>Применение правовых, организационных и технических мер по обеспечению безопасности персональных данных</li>
+                            <li>Оценка вреда, который может быть причинен субъектам персональных данных в случае нарушения требований законодательства</li>
+                            <li>Применение средств защиты информации, прошедших процедуру оценки соответствия</li>
+                            <li>Контроль за принимаемыми мерами по обеспечению безопасности персональных данных</li>
+                        </ul>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">7. Передача персональных данных третьим лицам</h2>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            ООО «МИНПАРТ» не передает ваши персональные данные третьим лицам, за исключением следующих случаев:
+                        </p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 2rem; line-height: 1.8; color: var(--dark-gray);">
+                            <li>Вы дали согласие на такие действия</li>
+                            <li>Передача необходима для исполнения договора, стороной которого является субъект персональных данных</li>
+                            <li>Передача предусмотрена законодательством Российской Федерации в рамках установленной процедуры</li>
+                            <li>В целях обеспечения возможности защиты прав и законных интересов ООО «МИНПАРТ» или третьих лиц в случаях, когда субъект персональных данных нарушает условия использования сайта</li>
+                        </ul>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">8. Права субъектов персональных данных</h2>
+                        <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--dark-gray);">
+                            В соответствии с законодательством Российской Федерации вы имеете право:
+                        </p>
+                        <ul style="margin-bottom: 1.5rem; padding-left: 2rem; line-height: 1.8; color: var(--dark-gray);">
+                            <li>Получать информацию, касающуюся обработки ваших персональных данных, в том числе содержащую подтверждение факта обработки персональных данных ООО «МИНПАРТ»</li>
+                            <li>Требовать уточнения персональных данных, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки</li>
+                            <li>Отозвать согласие на обработку персональных данных</li>
+                            <li>Обжаловать действия или бездействие ООО «МИНПАРТ» в уполномоченный орган по защите прав субъектов персональных данных или в судебном порядке</li>
+                            <li>Получить информацию о сроках хранения персональных данных</li>
+                            <li>Требовать уведомления всех лиц, которым ранее были сообщены неверные или неполные персональные данные, обо всех произведенных в них исключениях, исправлениях или дополнениях</li>
+                        </ul>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            Для реализации указанных прав вы можете направить письменный запрос в ООО «МИНПАРТ» по адресу, указанному в разделе «Контактная информация» настоящей Политики.
+                        </p>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">9. Хранение персональных данных</h2>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            Персональные данные хранятся в течение срока, необходимого для достижения целей их обработки, или в течение срока, установленного законодательством Российской Федерации. После достижения целей обработки или истечения срока хранения персональные данные подлежат уничтожению или обезличиванию в порядке, установленном законодательством Российской Федерации.
+                        </p>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">10. Изменения в Политике конфиденциальности</h2>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            ООО «МИНПАРТ» оставляет за собой право вносить изменения в настоящую Политику конфиденциальности. Все изменения вступают в силу с момента их публикации на сайте. Рекомендуем периодически просматривать данную страницу для ознакомления с актуальной информацией.
+                        </p>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            При внесении существенных изменений в Политику конфиденциальности мы уведомим вас путем размещения уведомления на сайте или отправки уведомления на указанный вами адрес электронной почты.
+                        </p>
+
+                        <h2 style="color: var(--primary-blue); margin-top: 2.5rem; margin-bottom: 1rem; font-size: 1.75rem;">11. Контактная информация</h2>
+                        <p style="margin-bottom: 1rem; line-height: 1.8; color: var(--dark-gray);">
+                            По всем вопросам, связанным с обработкой персональных данных, а также для реализации ваших прав как субъекта персональных данных, вы можете обращаться:
+                        </p>
+                        <p style="margin-bottom: 1.5rem; line-height: 1.8; color: var(--dark-gray);">
+                            <strong>ООО «МИНПАРТ»</strong><br>
+                            Адрес: 620142, Свердловская область, г. Екатеринбург, ул. Белинского, д. 182<br>
+                            Телефон: +7 922 108 47 44<br>
+                            Email: minpart66@mail.ru
+                        </p>
+
+                        <p style="margin-top: 3rem; margin-bottom: 1.5rem; padding-top: 2rem; border-top: 1px solid rgba(59, 130, 246, 0.2); text-align: center; line-height: 1.8; color: var(--dark-gray);">
+                            Актуальная версия Политики конфиденциальности размещена по адресу: <a href="privacy-policy.html" style="color: var(--primary-blue); text-decoration: none;">privacy-policy.html</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="wrapper">
+            <div class="footer__wrap">
+                <div class="footer__contacts">
+                    <div class="footer__phones">
+                        <a href="tel:+79221084744">+7 922 108 47 44</a>
+                    </div>
+
+                    <div class="footer__address">
+                        620142, Свердловская область, г Екатеринбург, ул. Белинского, д. 182
+                    </div>
+
+                    <div class="footer__emails">
+                        <a href="mailto:minpart66@mail.ru">minpart66@mail.ru</a>
+                    </div>
+                </div>
+
+                <ul class="footer__menu footer__menu_general">
+                    <p class="footer__menu-caption">ООО «Минпарт»</p>
+                    <li class="footer__menu-item">
+                        <a href="about.html">О компании</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="products.html">Каталог</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+
+                <ul class="footer__menu footer__menu_services">
+                    <p class="footer__menu-caption">Услуги</p>
+                    <li class="footer__menu-item">
+                        <a href="products.html">Поставка промышленного оборудования и запасных частей</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="contacts.html">Технические консультации</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="contacts.html">Сервисное сопровождение</a>
+                    </li>
+                </ul>
+
+                <div class="footer__copyright">
+                    <span>©</span> ООО «Минпарт», 2024
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminLogin()">&times;</span>
+            <h2>Вход</h2>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Имя пользователя</label>
+                    <input type="text" id="admin-username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Пароль</label>
+                    <input type="password" id="admin-password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <div id="login-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/common.js"></script>
+</body>
+</html>

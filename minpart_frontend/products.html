@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров - ООО «МИНПАРТ»</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .product-card-expanded {
+            display: none;
+            margin-top: 1rem;
+            padding: 1.5rem;
+            background: var(--light-gray);
+            border-radius: 5px;
+            border-left: 4px solid var(--primary-blue);
+        }
+        .product-card-expanded.show {
+            display: block;
+        }
+        .product-card-expanded h4 {
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+        }
+        .product-card-expanded pre {
+            white-space: pre-line;
+            font-family: inherit;
+            line-height: 1.6;
+            margin: 0;
+            font-size: 0.85rem;
+        }
+        .toggle-btn {
+            background: var(--secondary-blue);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: auto;
+            transition: background 0.3s;
+            width: 100%;
+            flex-shrink: 0;
+        }
+        .toggle-btn:hover {
+            background: var(--primary-blue);
+        }
+        #specifications-modal .modal-content {
+            max-width: 800px;
+            width: 90%;
+            min-width: 600px;
+            padding: 1.5rem;
+            margin: 5% auto;
+        }
+        #spec-modal-content {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            overflow: hidden;
+            padding: 0;
+        }
+        #spec-modal-image {
+            flex: 0 0 300px;
+            max-width: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+        }
+        #spec-modal-image img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: contain;
+            object-position: left center;
+            border-radius: 8px;
+            background-color: var(--light-gray);
+            padding: 0.5rem;
+            margin: 0;
+        }
+        #spec-modal-text {
+            flex: 1;
+            min-width: 0;
+        }
+        #spec-modal-text pre {
+            white-space: pre-line;
+            font-family: inherit;
+            line-height: 1.8;
+            font-size: 0.95rem;
+            color: var(--dark-gray);
+            margin: 0;
+        }
+        @media (max-width: 768px) {
+            #specifications-modal .modal-content {
+                min-width: 90%;
+                max-width: 90%;
+            }
+            #spec-modal-content {
+                flex-direction: column;
+            }
+            #spec-modal-image {
+                flex: 0 0 auto;
+                max-width: 100%;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="about-page">
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/minpart_logo.png" alt="МИНПАРТ" class="logo-img">
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="about.html" class="nav-link">О компании</a>
+                    <a href="products.html" class="nav-link active">Каталог</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                </nav>
+                <button class="btn-admin" onclick="openAdminLogin()">Войти</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Заголовок страницы -->
+    <section class="about-header-text">
+        <div class="container">
+            <h1 class="about-main-title">Каталог товаров</h1>
+            <p class="about-main-subtitle">Запчасти оборудования для горно-обогатительной промышленности</p>
+        </div>
+    </section>
+
+
+    <section class="products-page about-page-bg">
+        <div class="container">
+            
+            <div class="products-filters" id="category-filters">
+                <button class="filter-btn active" data-filter="" onclick="filterByCategory('')">Все запчасти</button>
+                <button class="filter-btn" data-filter="Для дробилок" onclick="filterByCategory('Для дробилок')">Для дробилок</button>
+                <button class="filter-btn" data-filter="Для мельниц" onclick="filterByCategory('Для мельниц')">Для мельниц</button>
+                <button class="filter-btn" data-filter="Для компрессоров и насосов" onclick="filterByCategory('Для компрессоров и насосов')">Для компрессоров и насосов</button>
+                <button class="filter-btn" data-filter="Другие" onclick="filterByCategory('Другие')">Другие</button>
+                <button class="filter-btn" data-filter="Услуги" onclick="filterByCategory('Услуги')">Услуги</button>
+            </div>
+            
+            <div class="products-grid" id="products-grid">
+                <p>Загрузка товаров...</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrap">
+                <div class="footer__contacts">
+                    <div class="footer__phones">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <a href="tel:+79221084744">+7 922 108 47 44</a>
+                    </div>
+
+                    <div class="footer__address">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>620142, Свердловская область, г Екатеринбург, ул. Белинского, д. 182</span>
+                    </div>
+
+                    <div class="footer__emails">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.125rem;">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <a href="mailto:minpart66@mail.ru">minpart66@mail.ru</a>
+                    </div>
+                </div>
+
+                <ul class="footer__menu footer__menu_general">
+                    <p class="footer__menu-caption">ООО «Минпарт»</p>
+                    <li class="footer__menu-item">
+                        <a href="about.html">О компании</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="products.html">Каталог</a>
+                    </li>
+                    <li class="footer__menu-item">
+                        <a href="contacts.html">Контакты</a>
+                    </li>
+                </ul>
+
+                <div class="footer__copyright">
+                    <span>©</span> ООО «Минпарт», 2024
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminLogin()">&times;</span>
+            <h2>Вход</h2>
+            <form id="admin-login-form">
+                <div class="form-group">
+                    <label for="admin-username">Имя пользователя</label>
+                    <input type="text" id="admin-username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="admin-password">Пароль</label>
+                    <input type="password" id="admin-password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Войти</button>
+                <div id="login-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <div id="specifications-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeSpecificationsModal()">&times;</span>
+            <div id="spec-modal-content">
+                <p>Загрузка...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/company-data.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/common.js"></script>
+    <script>
+        let allProducts = [];
+        let useDatabase = true; // Флаг для использования базы данных
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadProducts();
+            
+            // Проверка якоря для открытия карточки товара
+            const hash = window.location.hash;
+            if (hash && hash.startsWith('#product-')) {
+                const productId = parseInt(hash.replace('#product-', ''));
+                setTimeout(() => {
+                    toggleProductDetails(productId);
+                }, 500);
+            }
+        });
+
+        async function loadProducts(filterCategory = '') {
+            // Если выбраны услуги, загружаем их отдельно
+            if (filterCategory === 'Услуги') {
+                try {
+                    const services = await publicAPI.getServices();
+                    const servicesProducts = services.map(service => ({
+                        id: 'service_' + service.id,
+                        name: service.name,
+                        category: 'Услуги',
+                        filter_category: 'Услуги',
+                        description: service.description || '',
+                        specifications: service.description || '',
+                        image_url: service.image_url || 'images/placeholder.jpg',
+                        isService: true
+                    }));
+                    renderProducts(servicesProducts);
+                } catch (error) {
+                    console.error('Ошибка загрузки услуг:', error);
+                    document.getElementById('products-grid').innerHTML = '<p>Ошибка загрузки услуг</p>';
+                }
+                return;
+            }
+
+            if (useDatabase) {
+                try {
+                    // Загружаем из базы данных товары категорий "Дробильное оборудование" и "Оборудование обогащения"
+                    const dbCrusher = await publicAPI.getEquipment('Дробильное оборудование');
+                    const dbMill = await publicAPI.getEquipment('Оборудование обогащения');
+                    
+                    // Преобразуем данные из БД в формат для отображения
+                    const dbProducts = [
+                        ...dbCrusher.map(eq => ({
+                            id: eq.id,
+                            name: eq.name,
+                            category: eq.category,
+                            filter_category: 'Для дробилок',
+                            description: eq.description,
+                            specifications: eq.specifications,
+                            image_url: eq.image_url
+                        })),
+                        ...dbMill.map(eq => ({
+                            id: eq.id,
+                            name: eq.name,
+                            category: eq.category,
+                            filter_category: 'Для мельниц',
+                            description: eq.description,
+                            specifications: eq.specifications,
+                            image_url: eq.image_url
+                        }))
+                    ];
+                    
+                    // Также загружаем статические данные для других категорий
+                    const staticProducts = getAllProducts().filter(p => 
+                        p.filter_category !== 'Для дробилок' && p.filter_category !== 'Для мельниц'
+                    );
+                    
+                    allProducts = [...dbProducts, ...staticProducts];
+                    
+                    if (filterCategory) {
+                        allProducts = allProducts.filter(p => p.filter_category === filterCategory);
+                    }
+                    renderProducts(allProducts);
+                } catch (error) {
+                    console.error('Ошибка загрузки из БД, используем статические данные:', error);
+                    useDatabase = false;
+                    loadProducts(filterCategory);
+                }
+            } else {
+                allProducts = filterCategory ? getProductsByFilter(filterCategory) : getAllProducts();
+                renderProducts(allProducts);
+            }
+        }
+
+        function filterByCategory(filterCategory) {
+            // Обновить активную кнопку
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.filter === filterCategory) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            loadProducts(filterCategory || '');
+        }
+
+        function renderProducts(products) {
+            const grid = document.getElementById('products-grid');
+            
+            if (products.length === 0) {
+                grid.innerHTML = '<p>Товары не найдены</p>';
+                return;
+            }
+            
+            grid.innerHTML = products.map(product => {
+                const isCrusher = product.image_url && product.image_url.includes('crusher');
+                const isMill = product.image_url && product.image_url.includes('mill');
+                const isCompressorPump = product.image_url && product.image_url.includes('compressor_pump');
+                const isOther = product.image_url && product.image_url.includes('other');
+                const isService = product.isService || (product.image_url && product.image_url.includes('service'));
+                const cardClass = (isCrusher || isMill || isCompressorPump || isOther || isService) ? 'product-card crusher-card' : 'product-card';
+                
+                // Для услуг используем кнопку "Описание", для товаров - "Характеристики"
+                const buttonText = isService ? 'Описание' : 'Характеристики';
+                
+                return `
+                <div class="${cardClass}" id="product-card-${product.id}">
+                    <img src="${product.image_url || 'images/placeholder.jpg'}" alt="${product.name}" class="product-image" onerror="this.src='images/placeholder.jpg'" onclick="openSpecificationsModal('${product.id}')" style="cursor: pointer;">
+                    <div class="product-info">
+                        <h3 class="product-name">${product.name}</h3>
+                        <button class="toggle-btn" onclick="openSpecificationsModal('${product.id}')">
+                            ${buttonText}
+                        </button>
+                    </div>
+                </div>
+            `;
+            }).join('');
+        }
+
+        async function getProductById(id) {
+            // Убираем кавычки, если они есть
+            if (typeof id === 'string') {
+                id = id.replace(/['"]/g, '');
+            }
+            
+            // Если это услуга, загружаем из API
+            if (typeof id === 'string' && id.startsWith('service_')) {
+                const serviceId = parseInt(id.replace('service_', ''));
+                const services = await publicAPI.getServices();
+                const service = services.find(s => s.id === serviceId);
+                if (service) {
+                    return {
+                        id: 'service_' + service.id,
+                        name: service.name,
+                        description: service.description || '',
+                        specifications: service.description || '',
+                        image_url: service.image_url || 'images/placeholder.jpg',
+                        isService: true
+                    };
+                }
+            }
+            
+            // Преобразуем ID в число, если это возможно
+            const numericId = typeof id === 'string' && !isNaN(id) ? parseInt(id) : id;
+            
+            // Сначала ищем в загруженных продуктах (используем == для сравнения)
+            const product = allProducts.find(p => p.id == id || p.id == numericId);
+            if (product) return product;
+            // Если не найдено, ищем в статических данных
+            return PRODUCTS_DATA.find(p => p.id == id || p.id == numericId);
+        }
+
+        async function openSpecificationsModal(productId) {
+            const product = await getProductById(productId);
+            if (!product) return;
+            
+            const modal = document.getElementById('specifications-modal');
+            const content = document.getElementById('spec-modal-content');
+            
+            const imageUrl = product.image_url || 'images/placeholder.jpg';
+            // Для услуг показываем описание, для товаров - характеристики
+            const text = product.isService ? (product.description || 'Описание не указано') : (product.specifications || 'Характеристики не указаны');
+            
+            content.innerHTML = `
+                <div id="spec-modal-image">
+                    <img src="${imageUrl}" alt="${product.name}" onerror="this.src='images/placeholder.jpg'">
+                </div>
+                <div id="spec-modal-text">
+                    <h3 style="color: var(--primary-blue); margin-bottom: 1rem; font-size: 1.25rem;">${product.name}</h3>
+                    <pre>${text}</pre>
+                </div>
+            `;
+            
+            modal.style.display = 'block';
+        }
+
+        function closeSpecificationsModal() {
+            const modal = document.getElementById('specifications-modal');
+            modal.style.display = 'none';
+        }
+
+        // Закрытие модального окна при клике вне его
+        window.onclick = function(event) {
+            const specModal = document.getElementById('specifications-modal');
+            if (event.target == specModal) {
+                closeSpecificationsModal();
+            }
+        }
+    </script>
+</body>
+</html>

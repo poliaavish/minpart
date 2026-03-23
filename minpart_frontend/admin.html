@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Административная панель - ООО «МИНПАРТ»</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #application-modal .modal-content {
+            max-width: 400px;
+            width: 85%;
+            padding: 1rem;
+            margin: 2% auto;
+            overflow: hidden;
+        }
+        #application-modal .form-group {
+            margin-bottom: 0.8rem;
+        }
+        #application-modal .form-group label {
+            font-size: 0.875rem;
+            margin-bottom: 0.3rem;
+        }
+        #application-modal .form-group input,
+        #application-modal .form-group select,
+        #application-modal .form-group textarea {
+            font-size: 0.875rem;
+            padding: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="admin-panel">
+        <div class="admin-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <img src="images/minpart_logo.png" alt="МИНПАРТ" class="logo-img">
+                    </div>
+                    <div class="admin-nav">
+                        <a href="#" onclick="showSection('applications'); return false;" id="nav-applications" class="active">Заявки</a>
+                        <a href="#" onclick="showSection('equipment'); return false;" id="nav-equipment">Оборудование</a>
+                        <a href="#" onclick="showSection('services'); return false;" id="nav-services">Услуги</a>
+                        <a href="#" onclick="logout(); return false;">Выйти</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Секция заявок -->
+            <div id="applications-section" class="admin-content">
+                <h2>Управление заявками</h2>
+                <div id="applications-list">
+                    <p>Загрузка заявок...</p>
+                </div>
+            </div>
+            
+            <!-- Секция оборудования -->
+            <div id="equipment-section" class="admin-content" style="display: none;">
+                <h2>Управление оборудованием</h2>
+                <p style="margin-bottom: 1rem; color: #666;">Выберите оборудование для редактирования характеристик</p>
+                <div id="equipment-list">
+                    <p>Загрузка оборудования...</p>
+                </div>
+            </div>
+            
+            <!-- Секция услуг -->
+            <div id="services-section" class="admin-content" style="display: none;">
+                <h2>Управление услугами</h2>
+                <p style="margin-bottom: 1rem; color: #666;">Выберите услугу для редактирования</p>
+                <div id="services-list">
+                    <p>Загрузка услуг...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно для редактирования заявки -->
+    <div id="application-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeApplicationModal()">&times;</span>
+            <form id="application-edit-form">
+                <div class="form-group">
+                    <label for="app-customer-name">Имя клиента</label>
+                    <input type="text" id="app-customer-name" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="app-email">Email</label>
+                    <input type="email" id="app-email" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="app-phone">Телефон</label>
+                    <input type="text" id="app-phone" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="app-company">Название компании</label>
+                    <input type="text" id="app-company" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="app-message">Сообщение</label>
+                    <textarea id="app-message" rows="5" readonly></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="app-status">Статус *</label>
+                    <select id="app-status" required>
+                        <option value="новая">Новая</option>
+                        <option value="просмотренная">Просмотренная</option>
+                        <option value="закрытая">Закрытая</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="app-notes">Заметки администратора</label>
+                    <textarea id="app-notes" rows="3"></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button type="submit" class="btn btn-primary">Сохранить</button>
+                    <button type="button" class="btn btn-secondary" id="delete-application-btn" onclick="deleteApplicationFromModal()" style="background-color: #dc2626; color: white; display: none;">Удалить заявку</button>
+                </div>
+                <div id="app-edit-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно для редактирования характеристик оборудования -->
+    <div id="equipment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeEquipmentModal()">&times;</span>
+            <form id="equipment-edit-form">
+                <div class="form-group">
+                    <label for="equipment-name">Название оборудования</label>
+                    <input type="text" id="equipment-name" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="equipment-specifications">Характеристики *</label>
+                    <textarea id="equipment-specifications" rows="10" required placeholder="Введите характеристики оборудования. Каждая характеристика с новой строки, можно использовать маркеры (•, -)"></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button type="submit" class="btn btn-primary">Сохранить характеристики</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeEquipmentModal()">Отмена</button>
+                </div>
+                <div id="equipment-edit-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно для редактирования услуги -->
+    <div id="service-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeServiceModal()">&times;</span>
+            <h2>Редактирование услуги</h2>
+            <form id="service-edit-form">
+                <div class="form-group">
+                    <label for="service-name">Название услуги *</label>
+                    <input type="text" id="service-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="service-description">Описание</label>
+                    <textarea id="service-description" rows="5"></textarea>
+                </div>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button type="submit" class="btn btn-primary">Сохранить</button>
+                    <button type="button" class="btn btn-secondary" onclick="closeServiceModal()">Отмена</button>
+                </div>
+                <div id="service-edit-message" class="form-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
